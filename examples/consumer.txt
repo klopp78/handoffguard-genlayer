@@ -1,0 +1,3 @@
+Demo reader v1
+Input records must be UTF-8 encoded.
+Each record must end in one LF byte.

@@ -1,0 +1,3 @@
+Demo exporter v1
+Records are always emitted as UTF-8 text.
+Every record ends with a single LF byte.
