@@ -1,0 +1,15 @@
+{
+  "address": "0x65E5E48a32924647EEA0581110Cf70f90113d5C6",
+  "publisher": "0xe22d4dc6865bd451411479d3a146eafbd87d156b",
+  "consumer": "0x1ca1256c6b1ac85dfcefef6fe3fa2bae996ec271",
+  "rid": "7765e08bfedcdf3a2c372701b3255871004accb150d9ab3477066e4ecf5f0430",
+  "aid": "04b709d26655441610825f41f63a92b51ac9fdaf5d787c9d6b8cf3cafcd37a04",
+  "transactions": [
+    "0x11d5f6765dbd707ff6f604347c8d691bf570afd873394a21f2c937dc6cf0d526",
+    "0xaa38faa893cadc2341b4fffd4a6d6ed06e091e5e9f739ca4459977667aad075d",
+    "0x3f5cc3854773f8dbffd1d6827beb6d5b4f32d99e0e0a1d3338c64ace7a3eb48d",
+    "0x961b8bf418b280cfbb6c6a92c1b3137d2db054409bfd65b4ff9fa8beb3bb327f",
+    "0xafbd8551843f5b39cc8f1f86a3f5fa98aa2780ba45decd54c2e70c994c451bc0"
+  ],
+  "scope": "Controlled fixture demonstration. No real transfers, organic users or binary correctness claims."
+}

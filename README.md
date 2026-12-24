@@ -2,6 +2,24 @@
 
 Can a downstream task rely on the interface promised by a specific upstream revision? This reusable GenLayer registry matches every requirement against the **declared** guarantees of a wallet-scoped release. A writer changing UTF-8 to another encoding can break a reader even if both components pass their own tests.
 
+## Verified Studionet instance
+
+[Contract](https://explorer-studio.genlayer.com/address/0x65E5E48a32924647EEA0581110Cf70f90113d5C6).
+The [manifest](demo.json) links five FINALIZED successful transactions in order:
+deploy, publish, assess, accept, revoke. Two operator-owned test accounts were used.
+The live comparison returned covered/0 and covered/1; acceptance was read back as
+usable=true before revocation. Final state is revoked with usable=false; the
+immutable acceptance remains readable. No token transfers or organic usage claimed.
+
+Run `npm ci --ignore-scripts` and `node scripts/verify.mjs` on Node 22 to check source,
+exact calls, senders, zero user value, fixtures, commitments and retained receipt.
+Historical usable=true was observed before revoking; the verifier checks current
+false and the finalized acceptance and revocation, not an archived historical call.
+
+The earlier instance 0x842fDaf5A758c5093097E47C8Db94F0fdf9e19c3 is a failed
+integration attempt, not this submitted deployment. Its array-format model output
+was inconclusive. The submitted source requires an explicit object envelope.
+
 ## Reproduce in GenLayer Studio
 
 Deploy [handoff_guard.py](contracts/handoff_guard.py) without arguments using normal consensus. Use two distinct test wallets. No payable calls or token transfers. Keep all records public and non-sensitive.
