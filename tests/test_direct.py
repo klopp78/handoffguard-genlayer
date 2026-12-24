@@ -48,7 +48,7 @@ def env():
 def assess(env, rows=OK):
     vm,c,rid = env
     vm.clear_mocks()
-    vm.mock_llm('HANDOFF_V1',json.dumps(json.dumps(rows)))
+    vm.mock_llm('HANDOFF_V1',json.dumps(json.dumps({"rows":rows})))
     aid = c.assess(rid,D,R,'reader-001')
     assert aid == digest(['review.v1',C,'reader-001'])
     return aid
